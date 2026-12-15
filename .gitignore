@@ -1,0 +1,33 @@
+
+# Eclipse workspace
+.metadata/
+**/.metadata/
+.settings/
+.project
+.classpath
+
+# Java / Spring Boot
+**/target/
+*.class
+*.log
+
+# Uploaded resumes and files
+backend/uploads/
+
+# React / Node
+frontend/node_modules/
+frontend/dist/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# IDE and operating system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Personal task documents
+Task pdf's/
